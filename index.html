@@ -67,6 +67,7 @@ nav a:hover{background:var(--lem);color:#10164a}
 .stk{position:absolute;font:800 clamp(13px,1.5vw,17px)/1.1 Unbounded,sans-serif;color:#10164a;border:3px solid #10164a;border-radius:999px;padding:10px 16px;white-space:nowrap;box-shadow:3px 3px 0 #10164a}
 .s1{background:var(--lem);top:-14px;left:-10px;transform:rotate(-8deg)}
 .s3{background:#fff;color:var(--cob);bottom:8%;left:-12px;border-radius:50%;width:96px;height:96px;display:grid;place-items:center;text-align:center;padding:0;white-space:normal;font-size:14px;transform:rotate(-10deg)}
+@media(min-width:821px){.shot img{aspect-ratio:5/4;max-height:calc(100svh - 190px)}}
 @media(max-width:820px){.hgrid{grid-template-columns:minmax(0,1fr)}.shot{order:2;margin:20px 12px 8px 4px}.shot img{aspect-ratio:4/3}.hcopy{order:1}}
 /* ticker */
 .tick{background:var(--lem);color:#10164a;border-block:3px solid #10164a;overflow:hidden;white-space:nowrap}
@@ -150,7 +151,8 @@ footer a{color:#fff}
 .fl{display:flex;gap:18px;flex-wrap:wrap}
 .float{position:fixed;right:16px;bottom:16px;z-index:6}
 @media(min-width:821px){.float{display:none}}
-@media(min-width:1500px){.wrap{max-width:min(1640px,88vw)}.bar{max-width:min(1740px,92vw)}body{font-size:19px}h1{font-size:clamp(92px,6.2vw,128px)}h2{font-size:clamp(58px,3.6vw,72px)}h3{font-size:22px}.lead{font-size:22px}.lead2{font-size:20px}nav a{font-size:17px}.btn{min-height:62px;font-size:19px;padding:0 32px}.sz .ph{height:calc(var(--h,220px) * 1.25)}.ggrid figcaption{font-size:17px}.tagl{font-size:18px}.stk{font-size:19px}.s3{width:128px;height:128px;font-size:17px}}
+@media(min-width:1500px){.wrap{max-width:min(1640px,88vw)}.bar{max-width:min(1740px,92vw)}}
+@media(min-width:1800px){body{font-size:19px}h1{font-size:clamp(92px,6.2vw,128px)}h2{font-size:clamp(58px,3.6vw,72px)}h3{font-size:22px}.lead{font-size:22px}.lead2{font-size:20px}nav a{font-size:17px}.btn{min-height:62px;font-size:19px;padding:0 32px}.sz .ph{height:calc(var(--h,220px) * 1.25)}.ggrid figcaption{font-size:17px}.tagl{font-size:18px}.stk{font-size:19px}.s3{width:128px;height:128px;font-size:17px}}
 </style>
 </head>
 <body>
