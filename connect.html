@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bluemins Connect - the app for our shops</title>
+<meta name="description" content="Bluemins Connect: the free Android app for shops that buy Bluemins water. See your order on the way, your due and boxes bought, earn points and answer polls.">
+<meta name="theme-color" content="#2a3a9a">
+<meta property="og:title" content="Bluemins Connect - the app for our shops">
+<meta property="og:description" content="See your order on the way, your due and boxes bought, earn points and answer polls.">
+<meta property="og:image" content="https://bluemins.life/img/connect-home.webp">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--cob:#2a3a9a;--ink:#10164a;--sky:#e8f3ff;--mute:#4a5280;--wa:#1faa59}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 Figtree,system-ui,sans-serif;color:var(--ink);background:#fff}
+a{color:var(--cob)}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{background:var(--cob);color:#fff;padding:22px 0 40px}
+header .top a{color:#fff;text-decoration:none;font-weight:700}
+.hero{display:flex;gap:28px;align-items:center;flex-wrap:wrap;margin-top:22px}
+.hero .txt{flex:1 1 320px}
+.hero img.icon{width:72px;height:72px;border-radius:18px;background:#fff}
+h1{font:800 clamp(30px,7vw,48px)/1.1 Unbounded,sans-serif;margin:14px 0 10px}
+.lead{font-size:19px;opacity:.92;margin:0 0 20px}
+.hero .shot{flex:0 1 260px;margin:0 auto}
+.shot img{width:100%;height:auto;border-radius:22px;box-shadow:0 12px 40px rgba(0,0,0,.28);display:block}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 20px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px}
+.btn.wa{background:var(--wa);color:#fff}
+.btn.light{background:#fff;color:var(--cob)}
+.note{font-size:15px;opacity:.85;margin-top:10px}
+main{padding:10px 0 50px}
+h2{font:800 clamp(22px,4.5vw,28px)/1.25 Unbounded,sans-serif;color:var(--cob);margin:44px 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.card{background:var(--sky);border-radius:16px;padding:18px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;color:var(--mute);font-size:16px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px}
+.shots figure{margin:0}
+.shots figcaption{text-align:center;color:var(--mute);font-size:15px;margin-top:8px}
+ol.steps{padding-left:22px}
+ol.steps li{margin:8px 0}
+.box{background:var(--sky);border-radius:14px;padding:18px 20px;margin:14px 0}
+footer{border-top:1px solid #d7ddf3;padding:22px 0 40px;color:var(--mute);font-size:15px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="top"><a href="./">‹ Bluemins</a></div>
+    <div class="hero">
+      <div class="txt">
+        <img class="icon" src="img/connect-icon.png" alt="Bluemins Connect app icon" width="72" height="72">
+        <h1>Bluemins Connect</h1>
+        <p class="lead">The free Android app for shops that buy Bluemins water. Your order, your due and your points, in your pocket.</p>
+        <!-- After the app is published on Google Play, replace the button below with:
+             <a class="btn light" href="https://play.google.com/store/apps/details?id=life.bluemins.drop">Get it on Google Play</a> -->
+        <a class="btn wa" href="https://wa.me/917090443303?text=Hi%20Bluemins!%20Please%20switch%20on%20Bluemins%20Connect%20for%20my%20shop.%20Shop%20name%3A%20">Ask us to switch it on</a>
+        <p class="note">Coming to Google Play soon. Our team sends you the link.</p>
+      </div>
+      <div class="shot"><img src="img/connect-home.webp" alt="Bluemins Connect home screen with the current order, due and boxes bought" width="540" height="960"></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2>What you get</h2>
+  <div class="grid">
+    <div class="card"><h3>Your order on the way</h3><p>See the order we have for you, the products and boxes, and when it is delivered.</p></div>
+    <div class="card"><h3>Your due</h3><p>What you owe us right now, without asking.</p></div>
+    <div class="card"><h3>Boxes you bought</h3><p>This month, last month and this year, next to last year.</p></div>
+    <div class="card"><h3>Points</h3><p>Pay on time and earn points. Swap them for a free box between July and January.</p></div>
+    <div class="card"><h3>Polls</h3><p>Answer a short question now and then, earn points, and tell us what your shop needs.</p></div>
+    <div class="card"><h3>Alerts</h3><p>A notification when your order is received and when it is delivered. Call or WhatsApp us in one tap.</p></div>
+  </div>
+
+  <h2>See it</h2>
+  <div class="shots">
+    <figure><img class="shot-i" src="img/connect-login.webp" alt="Login with your mobile number" width="540" height="960" loading="lazy" style="width:100%;height:auto;border-radius:18px"><figcaption>Log in with your mobile</figcaption></figure>
+    <figure><img src="img/connect-home.webp" alt="Home screen" width="540" height="960" loading="lazy" style="width:100%;height:auto;border-radius:18px"><figcaption>Your order and due</figcaption></figure>
+    <figure><img src="img/connect-points.webp" alt="Points screen" width="540" height="960" loading="lazy" style="width:100%;height:auto;border-radius:18px"><figcaption>Your points</figcaption></figure>
+    <figure><img src="img/connect-polls.webp" alt="Polls screen" width="540" height="960" loading="lazy" style="width:100%;height:auto;border-radius:18px"><figcaption>Polls</figcaption></figure>
+  </div>
+  <p><small>Screens show a sample shop.</small></p>
+
+  <h2>How to start</h2>
+  <ol class="steps">
+    <li>Ask our team (or tap <b>Ask us to switch it on</b> above) to switch on Bluemins Connect for your shop. Tell us every mobile number that should log in.</li>
+    <li>Install <b>Bluemins Connect</b> on your Android phone from the link we send.</li>
+    <li>Type your shop's mobile number. We send a 6-digit code on WhatsApp. Type it in: no password to remember.</li>
+  </ol>
+  <div class="box">The app is for shops that already buy from Bluemins. <b>New to Bluemins?</b>
+    <a href="https://wa.me/917090443303?text=Hi%20Bluemins!%20I%20have%20a%20shop%20and%20want%20to%20stock%20Bluemins.%20Shop%20name%3A%20%2C%20Place%3A%20">Message us for a shop rate</a>
+    and our team will call you.</div>
+
+  <h2>Your privacy</h2>
+  <p>The app knows your shop and the mobile number you log in with. It does not use your location, contacts or photos, and shows no ads.
+    Read the <a href="connect-privacy.html">privacy policy</a>, or how to <a href="connect-privacy.html#delete">have your login deleted</a>.</p>
+
+  <h2>Help</h2>
+  <p>Phone and WhatsApp <a href="tel:+917090443303">+91 70904 43303</a>, Monday to Saturday, 10 am to 6 pm.</p>
+</main>
+
+<footer>
+  <div class="wrap">Bluemins is a brand of PureVibe Enterprises, Bijepur, Bargarh, Odisha. · <a href="./">bluemins.life</a> · <a href="connect-privacy.html">Privacy policy</a></div>
+</footer>
+</body>
+</html>
