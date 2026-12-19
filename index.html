@@ -13,6 +13,8 @@
 <meta property="og:image" content="https://bluemins.life/img/og.jpg?v=3">
 <meta property="og:url" content="https://bluemins.life/">
 <meta name="theme-color" content="#2a3a9a">
+<link rel="alternate" hreflang="en" href="https://bluemins.life/">
+<link rel="alternate" hreflang="or" href="https://bluemins.life/odia.html">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -54,6 +56,9 @@ nav a{white-space:nowrap;text-decoration:none;padding:8px 12px;border-radius:999
 nav a:hover{background:var(--lem);color:#10164a}
 @media(max-width:1040px){nav{display:none}}
 .hbtn{min-height:42px;padding:0 18px;font-size:15px;border-color:#10164a}
+.lang{margin-left:auto;white-space:nowrap;font-weight:700;font-size:16px;padding:8px 6px}
+.logo img,.bar .btn,.lang{flex:none}
+@media(max-width:420px){.bar{gap:8px}.bar .logo{font-size:18px;gap:8px}.bar .logo img{width:38px;height:38px}.bar .hbtn{padding:0 13px}}
 /* hero */
 .hero{background:var(--cob);color:#fff;padding-bottom:0;position:relative;overflow:hidden}
 .hgrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:20px 40px;align-items:center}
@@ -168,6 +173,7 @@ footer a{color:#fff}
   <div class="bar">
     <a class="logo" href="#top"><img src="img/logo-192.png" width="44" height="44" alt="">Bluemins</a>
     <nav aria-label="Sections"><a href="#sizes">Sizes</a><a href="#vibe">Gallery</a><a href="#how">How it's made</a><a href="#receipts">Licences</a><a href="#shops">For shops</a><a href="connect.html">App</a><a href="https://jobs.bluemins.life/">Jobs</a><a href="#contact">Contact</a></nav>
+    <a class="lang" href="odia.html" lang="or" hreflang="or">ଓଡ଼ିଆ</a>
     <a class="btn wa hbtn" data-wa="Hi Bluemins! I want to order water." href="#contact"><svg><use href="#wa"/></svg>Order</a>
   </div>
 </header>
